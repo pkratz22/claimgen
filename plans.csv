@@ -1,0 +1,5 @@
+slug,name,deductible,share,copay,max_oop,source
+bronze,Private BRONZE,6094,0.6,0,8700,Synthea src/main/resources/payers/insurance_plans.csv (Apache-2.0)
+silver,Private SILVER,4500,0.7,0,8700,Synthea src/main/resources/payers/insurance_plans.csv (Apache-2.0)
+gold,Private GOLD,1458,0.8,0,8700,Synthea src/main/resources/payers/insurance_plans.csv (Apache-2.0)
+ppo,Employer PPO with copay,1000,0.8,30,4500,PLACEHOLDER: invented to exercise copays; replace with your plan

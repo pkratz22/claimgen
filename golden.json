@@ -1,0 +1,36 @@
+{
+ "legacy": {
+  "eligibility.csv": "4f52850c51c858c9adfcf2e1e382d19f0c5bd33567e043c0869719c6c2249779",
+  "medical_claims.csv": "c86a5594c3b800f797190fe07ffdf6d94843a79ea7b45953539fc0fc6ffd15cd",
+  "members.csv": "a79bfd836595ed3ef69bdd7e82cb1d3d84b0deea5c96ce51d2df03837db05d1a",
+  "pharmacy_claims.csv": "223b016b0d71d901da8d92e4fad37b55af431ba77df8d08f254b398a8c390789"
+ },
+ "legacy_tail": {
+  "eligibility.csv": "986af22f1bab93df97646717a0a109836f9742b9464baeb16a1eb57962fbfd28",
+  "medical_claims.csv": "30a8f37b5ee795619e9452bcd1629985930cf409184e1175094d98cf5696ee61",
+  "members.csv": "e9e3d7f08deac59263c3b1b93d80d44e75d992d0f1e391e82a4a98f3af04f648",
+  "pharmacy_claims.csv": "726bd487fde728c1b69084bfc7d2f4ab9846ee03056d5afd5ce8dd44ab23777c"
+ },
+ "mix_export": {
+  "eligibility.csv": "0b4362585912a91a23b1cb5f1684b806e8b8cb1caf0ebc78fa991dc8f69fcbfb",
+  "medical_claims.csv": "d14efe8456b0bf6b16fc900a8ff3b941a1a7dd21873a49f3f85bc5cf804529b1",
+  "members.csv": "7bb357ca696cbb0dae5f7c53d8362ba3a4a63e1567c36f02a8a80d420b8bfbdc",
+  "pharmacy_claims.csv": "6ad2abc8c471cd1225f17b1a25d1890398a74f4520ccdf5fc1d4153d9115ae71",
+  "pipeline/G_eligibility.csv": "307a103856280079a0fbdad4cc63b14ed13c32ee9238b218cd696ee197f26118",
+  "pipeline/G_medical_claims.csv": "b32345127cdf013080efa9d828a5ae3f825d8a4e1c4565832958ac8fb08a073d",
+  "pipeline/G_pharmacy_claims.csv": "507ef5fee48e8fdc0039684b483172fc9ab0cd57b20ab1d7a8d68901c0416a68"
+ },
+ "national": {
+  "eligibility.csv": "3356caf797a75290b835b6c5e119c142beed68020388a160123e7ef2f50884b5",
+  "medical_claim_lines.csv": "dd81d1de6ba7be86993256a070b276d963cd3409b1434ebebf282d2e3f9f4420",
+  "medical_claims.csv": "9413150a108350722dd2a7cd18f981a508ba620adf69aee08df324ca4a1b91dd",
+  "members.csv": "9d32a8b4347decdd70f03ffdf7b53143f5c8c8a6c23e2eb53c2e7361990b0813",
+  "pharmacy_claims.csv": "5927267317655cfe41a7dde2a2fe5b67016f7204bde98e3925418d3c418e8f0b"
+ },
+ "plans": {
+  "eligibility.csv": "a730ac079e2322d9e694c1e36c62b6af102def06d9ac3ac85c206aed23c3cb31",
+  "medical_claims.csv": "db0ec30088dd4b41e1235e4daa44860b58cd2db5e65c1b8c51cc01360dda5d0c",
+  "members.csv": "eeb946eccac7c1720ec06b09639ce519f31b84042b7adb92c95293f38735793c",
+  "pharmacy_claims.csv": "7b48142bd1ce5b0996dc77d24bbb3aa8dd7ce42349da078a2dfa8e76323039c8"
+ }
+}

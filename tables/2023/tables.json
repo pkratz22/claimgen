@@ -1,0 +1,24 @@
+{
+ "data_year": 2023,
+ "source_files": {
+  "fy": "h251",
+  "rx": "h248a",
+  "events": "h248d,h248e,h248f,h248g",
+  "cond": "h249",
+  "other": "h248c",
+  "links": "h248i"
+ },
+ "built": "2026-11-19",
+ "builder": "build_national_tables.py",
+ "rxnorm_version": "02-Nov-2026",
+ "files": [
+  "drug_table.csv",
+  "dx_count_table.csv",
+  "dx_table.csv",
+  "household_table.csv",
+  "medical_table.csv",
+  "national_age_bands.csv",
+  "national_benchmarks.csv",
+  "national_region.csv"
+ ]
+}

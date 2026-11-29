@@ -1,0 +1,45 @@
+# Python and test tools
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.metrics/
+target/
+mutants/
+.coverage
+htmlcov/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tables made by update_tables.py --apply
+local_tables/
+
+# Generated output and your own data. Never commit real claims: they can hold personal health information.
+/out*/
+/new/
+/private/
+/dummy_cohort/
+*.parquet
+*.dta
+*.xlsx
+*.xls
+*.csv
+*.CSV
+
+# The only CSV files that belong in the project
+!/drug_table.csv
+!/drug_table_custom.csv
+!/dx_count_table.csv
+!/dx_table.csv
+!/household_table.csv
+!/medical_table.csv
+!/national_age_bands.csv
+!/national_benchmarks.csv
+!/national_region.csv
+!/plans.csv
+!/price_index.csv
+!/tables/*/*.csv

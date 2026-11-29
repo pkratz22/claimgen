@@ -1,0 +1,4 @@
+# Only build_national_tables.py (and update_tables.py --apply, when MEPS has new or revised data) needs these packages.
+# Everything else uses the Python standard library.
+pandas>=2.0
+numpy>=1.24
