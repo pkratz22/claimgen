@@ -1,4 +1,6 @@
 # claimgen
+[![tests](https://github.com/pkratz22/claimgen/actions/workflows/tests.yml/badge.svg)](https://github.com/pkratz22/claimgen/actions/workflows/tests.yml)
+
 Synthetic members, medical claims and pharmacy claims with population-level targets. `claimgen.py` uses only the Python standard library (Python 3.9 or newer) and runs on Windows, macOS and Linux.
 
 Commands below use `python3`. On Windows, use `py` instead.
@@ -26,7 +28,7 @@ py -m venv .venv
 .venv\Scripts\python -m pip install -r requirements-dev.txt
 .venv\Scripts\python -m pytest
 ```
-The tests take about 2 minutes.
+The tests take about 2 minutes. GitHub Actions also runs them on every push, on Windows, macOS and Linux with Python 3.9 and 3.13 (`.github/workflows/tests.yml`).
 
 ## Get the latest data
 The download includes a full set of tables, so claimgen works offline. To see whether newer data is available, without changing anything:
